@@ -1,0 +1,63 @@
+/* Navbar container */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  background-color: #141414;
+  color: white;
+  position: sticky;   /* makes navbar fixed at top */
+  top: 0;
+  z-index: 1000;
+}
+
+/* Netflix logo/title */
+.navbar h2 {
+  color: #e50914; /* Netflix red */
+  font-size: 38px;
+  font-weight: bold;
+  letter-spacing: 1px;
+  cursor: pointer;
+  margin: 0;
+}
+
+/* Navigation links container */
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+  margin: 0;
+  padding: 0;
+}
+
+/* Links style */
+.nav-links li a {
+  text-decoration: none;
+  color: #fff;
+  font-weight: 500;
+  font-size: 16px;
+  transition: all 0.3s ease;
+  position: relative;
+  padding-bottom: 5px;
+}
+
+/* Hover effect: red color */
+.nav-links li a:hover {
+  color: #e50914;
+}
+
+/* Active link underline (Netflix-style) */
+.nav-links li a.active {
+  color: #e50914;
+}
+
+.nav-links li a.active::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -2px;
+  width: 100%;
+  height: 2px;
+  background: #e50914;
+  border-radius: 2px;
+}

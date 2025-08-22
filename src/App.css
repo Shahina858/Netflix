@@ -1,0 +1,13 @@
+body {
+  margin: 0;
+  background-color: #141414;
+  font-family: Arial, sans-serif;
+}
+
+.App {
+  background-color: #141414;
+  min-height: 100vh;
+  color: white;
+  font-family: Arial, Helvetica, sans-serif;
+}
+

@@ -1,0 +1,53 @@
+.movie-list-section {
+  margin: 20px 0;
+  padding: 0 40px;
+  color: #fff;
+}
+
+.movie-list-section h2 {
+  font-size: 22px;
+  margin-bottom: 10px;
+  font-weight: 600;
+}
+/* 
+.movie-list {
+  display: flex;
+  gap: 15px;
+  overflow-x: auto;
+  scroll-behavior: smooth;
+  padding-bottom: 10px;
+
+} */
+/* .movie-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 20px;
+  padding: 20px 0;
+} */
+
+.movie-list::-webkit-scrollbar {
+  display: none; /* hide scrollbar like Netflix */
+}
+/* Default: desktop & tablet — use grid */
+/* Desktop & tablet: show 8 cards per row */
+.movie-list {
+  display: grid;
+  grid-template-columns: repeat(8, 1fr); /* 8 equal columns */
+  gap: 20px;
+  padding: 20px 40px;
+}
+
+/* Mobile: switch to horizontal scroll */
+@media (max-width: 768px) {
+  .movie-list {
+    display: flex;
+    gap: 15px;
+    overflow-x: auto;
+    scroll-behavior: smooth;
+    padding: 10px 0 10px 15px;
+  }
+
+  .movie-list::-webkit-scrollbar {
+    display: none;
+  }
+}

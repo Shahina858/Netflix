@@ -1,0 +1,11 @@
+.tvshows-page {
+  padding: 20px;
+  background-color: #141414;
+  color: white;
+}
+
+.tvshows-page h1 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+  color: #e50914; /* Netflix red */
+}
